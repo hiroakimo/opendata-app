@@ -603,10 +603,8 @@ async function catalogPage(env) {
      収集時点で記録しないと、後から遡って調べる作業が発生します。
      <code>datasets.license</code> / <code>attribution</code> を埋めてください。`);
   if (noRuns) warnings.push(
-    `<strong>同期の試行ログがありません。</strong>
-     いまの「最終更新」は取込に成功したファイルの時刻なので、
-     上流が落ちて何も取れなかった日は痕跡が残りません。
-     GitHub Actions から <code>sync_runs</code> に1行書くようにしてください。`);
+    `「最終同期」は、データの取り込みに成功した時刻です。
+     更新の確認は現在手動で行っており、確認だけの日は記録されません。`);
 
   return html(page("データセット一覧", `
 <h1>データセット一覧</h1>
