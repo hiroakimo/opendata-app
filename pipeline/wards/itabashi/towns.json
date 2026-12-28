@@ -1,0 +1,1106 @@
+{
+ "muni_code": "131199",
+ "muni_name": "板橋区",
+ "generated_at": "2026-09-16T09:59:42+00:00",
+ "key_code_scheme": "市区町村5桁＋S_AREA 6桁の11桁（丁目なしは末尾000）。境界の KEY_CODE は estat_key",
+ "area_code_rule": "地域コード = int(S_AREA[:3]) * 10 + int(S_AREA[3:])",
+ "boundary_source": {
+  "name": "e-Stat 令和2年国勢調査 小地域（町丁・字等）境界データ 東京都 世界測地系緯度経度 Shapefile",
+  "archive": "A002005212020DDSWC13.zip",
+  "file": "r2ka13.shp",
+  "dbf_sha256": "198aa78419301579c5d6333883ed4fbc793f383d914524f367ce4596a9482e81",
+  "shp_sha256": "b582065c424508d97f59b65d0b248b4c373e2676f0ccea37a3a6b9a1a86bc397",
+  "datum": "JGD2000"
+ },
+ "sakuragawa_target": "13119054001",
+ "towns": [
+  {
+   "area_code": "11",
+   "area_name": "板橋一丁目",
+   "key_code": "13119001001",
+   "estat_name": "板橋一丁目",
+   "estat_key": "13119001001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "12",
+   "area_name": "板橋二丁目",
+   "key_code": "13119001002",
+   "estat_name": "板橋二丁目",
+   "estat_key": "13119001002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "13",
+   "area_name": "板橋三丁目",
+   "key_code": "13119001003",
+   "estat_name": "板橋三丁目",
+   "estat_key": "13119001003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "14",
+   "area_name": "板橋四丁目",
+   "key_code": "13119001004",
+   "estat_name": "板橋四丁目",
+   "estat_key": "13119001004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "21",
+   "area_name": "加賀一丁目",
+   "key_code": "13119002001",
+   "estat_name": "加賀一丁目",
+   "estat_key": "13119002001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "22",
+   "area_name": "加賀二丁目",
+   "key_code": "13119002002",
+   "estat_name": "加賀二丁目",
+   "estat_key": "13119002002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "30",
+   "area_name": "大山東町",
+   "key_code": "13119003000",
+   "estat_name": "大山東町",
+   "estat_key": "131190030",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "40",
+   "area_name": "大山金井町",
+   "key_code": "13119004000",
+   "estat_name": "大山金井町",
+   "estat_key": "131190040",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "50",
+   "area_name": "熊野町",
+   "key_code": "13119005000",
+   "estat_name": "熊野町",
+   "estat_key": "131190050",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "60",
+   "area_name": "中丸町",
+   "key_code": "13119006000",
+   "estat_name": "中丸町",
+   "estat_key": "131190060",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "70",
+   "area_name": "南町",
+   "key_code": "13119007000",
+   "estat_name": "南町",
+   "estat_key": "131190070",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "80",
+   "area_name": "稲荷台",
+   "key_code": "13119008000",
+   "estat_name": "稲荷台",
+   "estat_key": "131190080",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "90",
+   "area_name": "仲宿",
+   "key_code": "13119009000",
+   "estat_name": "仲宿",
+   "estat_key": "131190090",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "100",
+   "area_name": "氷川町",
+   "key_code": "13119010000",
+   "estat_name": "氷川町",
+   "estat_key": "131190100",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "110",
+   "area_name": "栄町",
+   "key_code": "13119011000",
+   "estat_name": "栄町",
+   "estat_key": "131190110",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "120",
+   "area_name": "大山町",
+   "key_code": "13119012000",
+   "estat_name": "大山町",
+   "estat_key": "131190120",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "130",
+   "area_name": "大山西町",
+   "key_code": "13119013000",
+   "estat_name": "大山西町",
+   "estat_key": "131190130",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "140",
+   "area_name": "幸町",
+   "key_code": "13119014000",
+   "estat_name": "幸町",
+   "estat_key": "131190140",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "150",
+   "area_name": "中板橋",
+   "key_code": "13119015000",
+   "estat_name": "中板橋",
+   "estat_key": "131190150",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "160",
+   "area_name": "仲町",
+   "key_code": "13119016000",
+   "estat_name": "仲町",
+   "estat_key": "131190160",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "170",
+   "area_name": "弥生町",
+   "key_code": "13119017000",
+   "estat_name": "弥生町",
+   "estat_key": "131190170",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "180",
+   "area_name": "本町",
+   "key_code": "13119018000",
+   "estat_name": "本町",
+   "estat_key": "131190180",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "190",
+   "area_name": "大和町",
+   "key_code": "13119019000",
+   "estat_name": "大和町",
+   "estat_key": "131190190",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "200",
+   "area_name": "双葉町",
+   "key_code": "13119020000",
+   "estat_name": "双葉町",
+   "estat_key": "131190200",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "210",
+   "area_name": "富士見町",
+   "key_code": "13119021000",
+   "estat_name": "富士見町",
+   "estat_key": "131190210",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "220",
+   "area_name": "大谷口上町",
+   "key_code": "13119022000",
+   "estat_name": "大谷口上町",
+   "estat_key": "131190220",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "230",
+   "area_name": "大谷口北町",
+   "key_code": "13119023000",
+   "estat_name": "大谷口北町",
+   "estat_key": "131190230",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "241",
+   "area_name": "大谷口一丁目",
+   "key_code": "13119024001",
+   "estat_name": "大谷口一丁目",
+   "estat_key": "13119024001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "242",
+   "area_name": "大谷口二丁目",
+   "key_code": "13119024002",
+   "estat_name": "大谷口二丁目",
+   "estat_key": "13119024002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "251",
+   "area_name": "向原一丁目",
+   "key_code": "13119025001",
+   "estat_name": "向原一丁目",
+   "estat_key": "13119025001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "252",
+   "area_name": "向原二丁目",
+   "key_code": "13119025002",
+   "estat_name": "向原二丁目",
+   "estat_key": "13119025002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "253",
+   "area_name": "向原三丁目",
+   "key_code": "13119025003",
+   "estat_name": "向原三丁目",
+   "estat_key": "13119025003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "261",
+   "area_name": "小茂根一丁目",
+   "key_code": "13119026001",
+   "estat_name": "小茂根一丁目",
+   "estat_key": "13119026001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "262",
+   "area_name": "小茂根二丁目",
+   "key_code": "13119026002",
+   "estat_name": "小茂根二丁目",
+   "estat_key": "13119026002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "263",
+   "area_name": "小茂根三丁目",
+   "key_code": "13119026003",
+   "estat_name": "小茂根三丁目",
+   "estat_key": "13119026003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "264",
+   "area_name": "小茂根四丁目",
+   "key_code": "13119026004",
+   "estat_name": "小茂根四丁目",
+   "estat_key": "13119026004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "265",
+   "area_name": "小茂根五丁目",
+   "key_code": "13119026005",
+   "estat_name": "小茂根五丁目",
+   "estat_key": "13119026005",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "271",
+   "area_name": "常盤台一丁目",
+   "key_code": "13119027001",
+   "estat_name": "常盤台一丁目",
+   "estat_key": "13119027001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "272",
+   "area_name": "常盤台二丁目",
+   "key_code": "13119027002",
+   "estat_name": "常盤台二丁目",
+   "estat_key": "13119027002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "273",
+   "area_name": "常盤台三丁目",
+   "key_code": "13119027003",
+   "estat_name": "常盤台三丁目",
+   "estat_key": "13119027003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "274",
+   "area_name": "常盤台四丁目",
+   "key_code": "13119027004",
+   "estat_name": "常盤台四丁目",
+   "estat_key": "13119027004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "281",
+   "area_name": "南常盤台一丁目",
+   "key_code": "13119028001",
+   "estat_name": "南常盤台一丁目",
+   "estat_key": "13119028001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "282",
+   "area_name": "南常盤台二丁目",
+   "key_code": "13119028002",
+   "estat_name": "南常盤台二丁目",
+   "estat_key": "13119028002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "291",
+   "area_name": "東新町一丁目",
+   "key_code": "13119029001",
+   "estat_name": "東新町一丁目",
+   "estat_key": "13119029001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "292",
+   "area_name": "東新町二丁目",
+   "key_code": "13119029002",
+   "estat_name": "東新町二丁目",
+   "estat_key": "13119029002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "301",
+   "area_name": "上板橋一丁目",
+   "key_code": "13119030001",
+   "estat_name": "上板橋一丁目",
+   "estat_key": "13119030001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "302",
+   "area_name": "上板橋二丁目",
+   "key_code": "13119030002",
+   "estat_name": "上板橋二丁目",
+   "estat_key": "13119030002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "303",
+   "area_name": "上板橋三丁目",
+   "key_code": "13119030003",
+   "estat_name": "上板橋三丁目",
+   "estat_key": "13119030003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "310",
+   "area_name": "清水町",
+   "key_code": "13119031000",
+   "estat_name": "清水町",
+   "estat_key": "131190310",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "320",
+   "area_name": "蓮沼町",
+   "key_code": "13119032000",
+   "estat_name": "蓮沼町",
+   "estat_key": "131190320",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "330",
+   "area_name": "大原町",
+   "key_code": "13119033000",
+   "estat_name": "大原町",
+   "estat_key": "131190330",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "340",
+   "area_name": "泉町",
+   "key_code": "13119034000",
+   "estat_name": "泉町",
+   "estat_key": "131190340",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "350",
+   "area_name": "宮本町",
+   "key_code": "13119035000",
+   "estat_name": "宮本町",
+   "estat_key": "131190350",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "361",
+   "area_name": "志村一丁目",
+   "key_code": "13119036001",
+   "estat_name": "志村一丁目",
+   "estat_key": "13119036001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "362",
+   "area_name": "志村二丁目",
+   "key_code": "13119036002",
+   "estat_name": "志村二丁目",
+   "estat_key": "13119036002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "363",
+   "area_name": "志村三丁目",
+   "key_code": "13119036003",
+   "estat_name": "志村三丁目",
+   "estat_key": "13119036003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "371",
+   "area_name": "坂下一丁目",
+   "key_code": "13119037001",
+   "estat_name": "坂下一丁目",
+   "estat_key": "13119037001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "372",
+   "area_name": "坂下二丁目",
+   "key_code": "13119037002",
+   "estat_name": "坂下二丁目",
+   "estat_key": "13119037002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "373",
+   "area_name": "坂下三丁目",
+   "key_code": "13119037003",
+   "estat_name": "坂下三丁目",
+   "estat_key": "13119037003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "381",
+   "area_name": "東坂下一丁目",
+   "key_code": "13119038001",
+   "estat_name": "東坂下一丁目",
+   "estat_key": "13119038001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "382",
+   "area_name": "東坂下二丁目",
+   "key_code": "13119038002",
+   "estat_name": "東坂下二丁目",
+   "estat_key": "13119038002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "391",
+   "area_name": "小豆沢一丁目",
+   "key_code": "13119039001",
+   "estat_name": "小豆沢一丁目",
+   "estat_key": "13119039001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "392",
+   "area_name": "小豆沢二丁目",
+   "key_code": "13119039002",
+   "estat_name": "小豆沢二丁目",
+   "estat_key": "13119039002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "393",
+   "area_name": "小豆沢三丁目",
+   "key_code": "13119039003",
+   "estat_name": "小豆沢三丁目",
+   "estat_key": "13119039003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "394",
+   "area_name": "小豆沢四丁目",
+   "key_code": "13119039004",
+   "estat_name": "小豆沢四丁目",
+   "estat_key": "13119039004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "401",
+   "area_name": "西台一丁目",
+   "key_code": "13119040001",
+   "estat_name": "西台一丁目",
+   "estat_key": "13119040001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "402",
+   "area_name": "西台二丁目",
+   "key_code": "13119040002",
+   "estat_name": "西台二丁目",
+   "estat_key": "13119040002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "403",
+   "area_name": "西台三丁目",
+   "key_code": "13119040003",
+   "estat_name": "西台三丁目",
+   "estat_key": "13119040003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "404",
+   "area_name": "西台四丁目",
+   "key_code": "13119040004",
+   "estat_name": "西台四丁目",
+   "estat_key": "13119040004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "411",
+   "area_name": "中台一丁目",
+   "key_code": "13119041001",
+   "estat_name": "中台一丁目",
+   "estat_key": "13119041001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "412",
+   "area_name": "中台二丁目",
+   "key_code": "13119041002",
+   "estat_name": "中台二丁目",
+   "estat_key": "13119041002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "413",
+   "area_name": "中台三丁目",
+   "key_code": "13119041003",
+   "estat_name": "中台三丁目",
+   "estat_key": "13119041003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "421",
+   "area_name": "若木一丁目",
+   "key_code": "13119042001",
+   "estat_name": "若木一丁目",
+   "estat_key": "13119042001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "422",
+   "area_name": "若木二丁目",
+   "key_code": "13119042002",
+   "estat_name": "若木二丁目",
+   "estat_key": "13119042002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "423",
+   "area_name": "若木三丁目",
+   "key_code": "13119042003",
+   "estat_name": "若木三丁目",
+   "estat_key": "13119042003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "431",
+   "area_name": "蓮根一丁目",
+   "key_code": "13119043001",
+   "estat_name": "蓮根一丁目",
+   "estat_key": "13119043001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "432",
+   "area_name": "蓮根二丁目",
+   "key_code": "13119043002",
+   "estat_name": "蓮根二丁目",
+   "estat_key": "13119043002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "433",
+   "area_name": "蓮根三丁目",
+   "key_code": "13119043003",
+   "estat_name": "蓮根三丁目",
+   "estat_key": "13119043003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "440",
+   "area_name": "相生町",
+   "key_code": "13119044000",
+   "estat_name": "相生町",
+   "estat_key": "131190440",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "451",
+   "area_name": "前野町一丁目",
+   "key_code": "13119045001",
+   "estat_name": "前野町一丁目",
+   "estat_key": "13119045001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "452",
+   "area_name": "前野町二丁目",
+   "key_code": "13119045002",
+   "estat_name": "前野町二丁目",
+   "estat_key": "13119045002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "453",
+   "area_name": "前野町三丁目",
+   "key_code": "13119045003",
+   "estat_name": "前野町三丁目",
+   "estat_key": "13119045003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "454",
+   "area_name": "前野町四丁目",
+   "key_code": "13119045004",
+   "estat_name": "前野町四丁目",
+   "estat_key": "13119045004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "455",
+   "area_name": "前野町五丁目",
+   "key_code": "13119045005",
+   "estat_name": "前野町五丁目",
+   "estat_key": "13119045005",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "456",
+   "area_name": "前野町六丁目",
+   "key_code": "13119045006",
+   "estat_name": "前野町六丁目",
+   "estat_key": "13119045006",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "461",
+   "area_name": "赤塚一丁目",
+   "key_code": "13119046001",
+   "estat_name": "赤塚一丁目",
+   "estat_key": "13119046001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "462",
+   "area_name": "赤塚二丁目",
+   "key_code": "13119046002",
+   "estat_name": "赤塚二丁目",
+   "estat_key": "13119046002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "463",
+   "area_name": "赤塚三丁目",
+   "key_code": "13119046003",
+   "estat_name": "赤塚三丁目",
+   "estat_key": "13119046003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "464",
+   "area_name": "赤塚四丁目",
+   "key_code": "13119046004",
+   "estat_name": "赤塚四丁目",
+   "estat_key": "13119046004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "465",
+   "area_name": "赤塚五丁目",
+   "key_code": "13119046005",
+   "estat_name": "赤塚五丁目",
+   "estat_key": "13119046005",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "466",
+   "area_name": "赤塚六丁目",
+   "key_code": "13119046006",
+   "estat_name": "赤塚六丁目",
+   "estat_key": "13119046006",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "467",
+   "area_name": "赤塚七丁目",
+   "key_code": "13119046007",
+   "estat_name": "赤塚七丁目",
+   "estat_key": "13119046007",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "468",
+   "area_name": "赤塚八丁目",
+   "key_code": "13119046008",
+   "estat_name": "赤塚八丁目",
+   "estat_key": "13119046008",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "471",
+   "area_name": "赤塚新町一丁目",
+   "key_code": "13119047001",
+   "estat_name": "赤塚新町一丁目",
+   "estat_key": "13119047001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "472",
+   "area_name": "赤塚新町二丁目",
+   "key_code": "13119047002",
+   "estat_name": "赤塚新町二丁目",
+   "estat_key": "13119047002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "473",
+   "area_name": "赤塚新町三丁目",
+   "key_code": "13119047003",
+   "estat_name": "赤塚新町三丁目",
+   "estat_key": "13119047003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "481",
+   "area_name": "四葉一丁目",
+   "key_code": "13119048001",
+   "estat_name": "四葉一丁目",
+   "estat_key": "13119048001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "482",
+   "area_name": "四葉二丁目",
+   "key_code": "13119048002",
+   "estat_name": "四葉二丁目",
+   "estat_key": "13119048002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "490",
+   "area_name": "大門",
+   "key_code": "13119049000",
+   "estat_name": "大門",
+   "estat_key": "131190490",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "501",
+   "area_name": "三園一丁目",
+   "key_code": "13119050001",
+   "estat_name": "三園一丁目",
+   "estat_key": "13119050001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "502",
+   "area_name": "三園二丁目",
+   "key_code": "13119050002",
+   "estat_name": "三園二丁目",
+   "estat_key": "13119050002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "511",
+   "area_name": "成増一丁目",
+   "key_code": "13119051001",
+   "estat_name": "成増一丁目",
+   "estat_key": "13119051001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "512",
+   "area_name": "成増二丁目",
+   "key_code": "13119051002",
+   "estat_name": "成増二丁目",
+   "estat_key": "13119051002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "513",
+   "area_name": "成増三丁目",
+   "key_code": "13119051003",
+   "estat_name": "成増三丁目",
+   "estat_key": "13119051003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "514",
+   "area_name": "成増四丁目",
+   "key_code": "13119051004",
+   "estat_name": "成増四丁目",
+   "estat_key": "13119051004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "515",
+   "area_name": "成増五丁目",
+   "key_code": "13119051005",
+   "estat_name": "成増五丁目",
+   "estat_key": "13119051005",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "521",
+   "area_name": "徳丸一丁目",
+   "key_code": "13119052001",
+   "estat_name": "徳丸一丁目",
+   "estat_key": "13119052001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "522",
+   "area_name": "徳丸二丁目",
+   "key_code": "13119052002",
+   "estat_name": "徳丸二丁目",
+   "estat_key": "13119052002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "523",
+   "area_name": "徳丸三丁目",
+   "key_code": "13119052003",
+   "estat_name": "徳丸三丁目",
+   "estat_key": "13119052003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "524",
+   "area_name": "徳丸四丁目",
+   "key_code": "13119052004",
+   "estat_name": "徳丸四丁目",
+   "estat_key": "13119052004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "525",
+   "area_name": "徳丸五丁目",
+   "key_code": "13119052005",
+   "estat_name": "徳丸五丁目",
+   "estat_key": "13119052005",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "526",
+   "area_name": "徳丸六丁目",
+   "key_code": "13119052006",
+   "estat_name": "徳丸六丁目",
+   "estat_key": "13119052006",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "527",
+   "area_name": "徳丸七丁目",
+   "key_code": "13119052007",
+   "estat_name": "徳丸七丁目",
+   "estat_key": "13119052007",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "528",
+   "area_name": "徳丸八丁目",
+   "key_code": "13119052008",
+   "estat_name": "徳丸八丁目",
+   "estat_key": "13119052008",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "530",
+   "area_name": "東山町",
+   "key_code": "13119053000",
+   "estat_name": "東山町",
+   "estat_key": "131190530",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "541",
+   "area_name": "桜川一丁目",
+   "key_code": "13119054001",
+   "estat_name": "桜川一丁目",
+   "estat_key": "13119054001",
+   "matched_by": "code_rule+name",
+   "note": "原本は桜川一丁目と二丁目の合算値。データは原本どおり一丁目として保持。令和2年国勢調査では一丁目 5人 / 二丁目 2789人",
+   "boundary": [
+    {
+     "boundary_key": "13119054001",
+     "role": "primary",
+     "matched_by": "key_rule+name",
+     "note": "桜川一・二丁目の合算値を描く"
+    },
+    {
+     "boundary_key": "13119054002",
+     "role": "merged",
+     "matched_by": "merged_area",
+     "note": "値は桜川一丁目（地域コード541）の合算値に含まれる"
+    }
+   ]
+  },
+  {
+   "area_code": "543",
+   "area_name": "桜川三丁目",
+   "key_code": "13119054003",
+   "estat_name": "桜川三丁目",
+   "estat_key": "13119054003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "551",
+   "area_name": "高島平一丁目",
+   "key_code": "13119055001",
+   "estat_name": "高島平一丁目",
+   "estat_key": "13119055001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "552",
+   "area_name": "高島平二丁目",
+   "key_code": "13119055002",
+   "estat_name": "高島平二丁目",
+   "estat_key": "13119055002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "553",
+   "area_name": "高島平三丁目",
+   "key_code": "13119055003",
+   "estat_name": "高島平三丁目",
+   "estat_key": "13119055003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "554",
+   "area_name": "高島平四丁目",
+   "key_code": "13119055004",
+   "estat_name": "高島平四丁目",
+   "estat_key": "13119055004",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "555",
+   "area_name": "高島平五丁目",
+   "key_code": "13119055005",
+   "estat_name": "高島平五丁目",
+   "estat_key": "13119055005",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "556",
+   "area_name": "高島平六丁目",
+   "key_code": "13119055006",
+   "estat_name": "高島平六丁目",
+   "estat_key": "13119055006",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "557",
+   "area_name": "高島平七丁目",
+   "key_code": "13119055007",
+   "estat_name": "高島平七丁目",
+   "estat_key": "13119055007",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "558",
+   "area_name": "高島平八丁目",
+   "key_code": "13119055008",
+   "estat_name": "高島平八丁目",
+   "estat_key": "13119055008",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "559",
+   "area_name": "高島平九丁目",
+   "key_code": "13119055009",
+   "estat_name": "高島平九丁目",
+   "estat_key": "13119055009",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "561",
+   "area_name": "新河岸一丁目",
+   "key_code": "13119056001",
+   "estat_name": "新河岸一丁目",
+   "estat_key": "13119056001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "562",
+   "area_name": "新河岸二丁目",
+   "key_code": "13119056002",
+   "estat_name": "新河岸二丁目",
+   "estat_key": "13119056002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "563",
+   "area_name": "新河岸三丁目",
+   "key_code": "13119056003",
+   "estat_name": "新河岸三丁目",
+   "estat_key": "13119056003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "571",
+   "area_name": "舟渡一丁目",
+   "key_code": "13119057001",
+   "estat_name": "舟渡一丁目",
+   "estat_key": "13119057001",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "572",
+   "area_name": "舟渡二丁目",
+   "key_code": "13119057002",
+   "estat_name": "舟渡二丁目",
+   "estat_key": "13119057002",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "573",
+   "area_name": "舟渡三丁目",
+   "key_code": "13119057003",
+   "estat_name": "舟渡三丁目",
+   "estat_key": "13119057003",
+   "matched_by": "code_rule+name"
+  },
+  {
+   "area_code": "574",
+   "area_name": "舟渡四丁目",
+   "key_code": "13119057004",
+   "estat_name": "舟渡四丁目",
+   "estat_key": "13119057004",
+   "matched_by": "code_rule+name"
+  }
+ ],
+ "excluded": [
+  {
+   "area_code": "542",
+   "area_name": "桜川二丁目",
+   "key_code_estat": "13119054002",
+   "reason": "全月空欄。値は地域コード541（桜川一丁目）に合算されている",
+   "merged_into_area_code": "541"
+  }
+ ]
+}

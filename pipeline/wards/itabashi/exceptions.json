@@ -1,0 +1,14 @@
+{
+ "web": {
+  "survey_date_exceptions": [
+   {
+    "id": "itabashi-survey-date-wareki-2025-02",
+    "series": "5歳",
+    "reference_date": "2025-02-01",
+    "reported": "令和7年1月31日",
+    "treatment": "accept_equivalent_date",
+    "note": "5歳刻み令和7年2月分のみ調査年月日が和暦表記（令和 7年 1月31日）。日付は基準日の前日で他の月と同じ。比較は空白を除いて行う"
+   }
+  ]
+ }
+}
