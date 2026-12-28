@@ -1,0 +1,973 @@
+{
+  "muni_code": "131083",
+  "city5": "13108",
+  "ward": "江東区",
+  "source": "町丁別・年齢別・男女別人口",
+  "exclude_boundaries": {
+    "131089990": "S_AREA=999099、414.0ha。中央防波堤内側埋立地（海の森1〜3丁目にあたる）。令和2年国勢調査では町名が未反映で丁目にも分かれていない"
+  },
+  "towns": [
+    {
+      "key_code": "13108001001",
+      "area_name": "清澄１丁目",
+      "oaza_code": "101",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108001002",
+      "area_name": "清澄２丁目",
+      "oaza_code": "102",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108001003",
+      "area_name": "清澄３丁目",
+      "oaza_code": "103",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108002001",
+      "area_name": "常盤１丁目",
+      "oaza_code": "111",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108002002",
+      "area_name": "常盤２丁目",
+      "oaza_code": "112",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108003001",
+      "area_name": "新大橋１丁目",
+      "oaza_code": "121",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108003002",
+      "area_name": "新大橋２丁目",
+      "oaza_code": "122",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108003003",
+      "area_name": "新大橋３丁目",
+      "oaza_code": "123",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108004001",
+      "area_name": "森下１丁目",
+      "oaza_code": "131",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108004002",
+      "area_name": "森下２丁目",
+      "oaza_code": "132",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108004003",
+      "area_name": "森下３丁目",
+      "oaza_code": "133",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108004004",
+      "area_name": "森下４丁目",
+      "oaza_code": "134",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108004005",
+      "area_name": "森下５丁目",
+      "oaza_code": "135",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108005001",
+      "area_name": "平野１丁目",
+      "oaza_code": "141",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108005002",
+      "area_name": "平野２丁目",
+      "oaza_code": "142",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108005003",
+      "area_name": "平野３丁目",
+      "oaza_code": "143",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108005004",
+      "area_name": "平野４丁目",
+      "oaza_code": "144",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108006001",
+      "area_name": "三好１丁目",
+      "oaza_code": "151",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108006002",
+      "area_name": "三好２丁目",
+      "oaza_code": "152",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108006003",
+      "area_name": "三好３丁目",
+      "oaza_code": "153",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108006004",
+      "area_name": "三好４丁目",
+      "oaza_code": "154",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108007001",
+      "area_name": "白河１丁目",
+      "oaza_code": "161",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108007002",
+      "area_name": "白河２丁目",
+      "oaza_code": "162",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108007003",
+      "area_name": "白河３丁目",
+      "oaza_code": "163",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108007004",
+      "area_name": "白河４丁目",
+      "oaza_code": "164",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108008000",
+      "area_name": "高橋",
+      "oaza_code": "170",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108009001",
+      "area_name": "佐賀１丁目",
+      "oaza_code": "201",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108009002",
+      "area_name": "佐賀２丁目",
+      "oaza_code": "202",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108010001",
+      "area_name": "永代１丁目",
+      "oaza_code": "211",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108010002",
+      "area_name": "永代２丁目",
+      "oaza_code": "212",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108011001",
+      "area_name": "福住１丁目",
+      "oaza_code": "221",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108011002",
+      "area_name": "福住２丁目",
+      "oaza_code": "222",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108012001",
+      "area_name": "深川１丁目",
+      "oaza_code": "231",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108012002",
+      "area_name": "深川２丁目",
+      "oaza_code": "232",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108013000",
+      "area_name": "冬木",
+      "oaza_code": "240",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108014001",
+      "area_name": "門前仲町１丁目",
+      "oaza_code": "251",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108014002",
+      "area_name": "門前仲町２丁目",
+      "oaza_code": "252",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108015001",
+      "area_name": "富岡１丁目",
+      "oaza_code": "261",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108015002",
+      "area_name": "富岡２丁目",
+      "oaza_code": "262",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108016001",
+      "area_name": "牡丹１丁目",
+      "oaza_code": "271",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108016002",
+      "area_name": "牡丹２丁目",
+      "oaza_code": "272",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108016003",
+      "area_name": "牡丹３丁目",
+      "oaza_code": "273",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108017001",
+      "area_name": "古石場１丁目",
+      "oaza_code": "281",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108017002",
+      "area_name": "古石場２丁目",
+      "oaza_code": "282",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108017003",
+      "area_name": "古石場３丁目",
+      "oaza_code": "283",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108018001",
+      "area_name": "越中島１丁目",
+      "oaza_code": "291",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108018002",
+      "area_name": "越中島２丁目",
+      "oaza_code": "292",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108018003",
+      "area_name": "越中島３丁目",
+      "oaza_code": "293",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108019001",
+      "area_name": "塩浜１丁目",
+      "oaza_code": "301",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108019002",
+      "area_name": "塩浜２丁目",
+      "oaza_code": "302",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108020001",
+      "area_name": "枝川１丁目",
+      "oaza_code": "311",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108020002",
+      "area_name": "枝川２丁目",
+      "oaza_code": "312",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108020003",
+      "area_name": "枝川３丁目",
+      "oaza_code": "313",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108021001",
+      "area_name": "豊洲１丁目",
+      "oaza_code": "321",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108021002",
+      "area_name": "豊洲２丁目",
+      "oaza_code": "322",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108021003",
+      "area_name": "豊洲３丁目",
+      "oaza_code": "323",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108021004",
+      "area_name": "豊洲４丁目",
+      "oaza_code": "324",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108021005",
+      "area_name": "豊洲５丁目",
+      "oaza_code": "325",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108021006",
+      "area_name": "豊洲６丁目",
+      "oaza_code": "326",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108022001",
+      "area_name": "東雲１丁目",
+      "oaza_code": "331",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108022002",
+      "area_name": "東雲２丁目",
+      "oaza_code": "332",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108023001",
+      "area_name": "有明１丁目",
+      "oaza_code": "341",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108023002",
+      "area_name": "有明２丁目",
+      "oaza_code": "342",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108023003",
+      "area_name": "有明３丁目",
+      "oaza_code": "343",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108023004",
+      "area_name": "有明４丁目",
+      "oaza_code": "344",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108024001",
+      "area_name": "辰巳１丁目",
+      "oaza_code": "351",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108024002",
+      "area_name": "辰巳２丁目",
+      "oaza_code": "352",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108024003",
+      "area_name": "辰巳３丁目",
+      "oaza_code": "353",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108025001",
+      "area_name": "潮見１丁目",
+      "oaza_code": "361",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108025002",
+      "area_name": "潮見２丁目",
+      "oaza_code": "362",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": null,
+      "area_name": "潮見３丁目",
+      "oaza_code": "363",
+      "muni_code": "131083",
+      "boundary": [],
+      "note": "令和2年国勢調査の小地域に区域がない"
+    },
+    {
+      "key_code": "13108026001",
+      "area_name": "青海１丁目",
+      "oaza_code": "371",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108026002",
+      "area_name": "青海２丁目",
+      "oaza_code": "372",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108026003",
+      "area_name": "青海３丁目",
+      "oaza_code": "373",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108026004",
+      "area_name": "青海４丁目",
+      "oaza_code": "374",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": null,
+      "area_name": "海の森１丁目",
+      "oaza_code": "381",
+      "muni_code": "131083",
+      "boundary": [],
+      "note": "2020年4月1日新設。令和2年国勢調査の小地域に丁目別の区域がない（131089990に含まれる）"
+    },
+    {
+      "key_code": null,
+      "area_name": "海の森２丁目",
+      "oaza_code": "382",
+      "muni_code": "131083",
+      "boundary": [],
+      "note": "2020年4月1日新設。令和2年国勢調査の小地域に丁目別の区域がない（131089990に含まれる）"
+    },
+    {
+      "key_code": null,
+      "area_name": "海の森３丁目",
+      "oaza_code": "383",
+      "muni_code": "131083",
+      "boundary": [],
+      "note": "2020年4月1日新設。令和2年国勢調査の小地域に丁目別の区域がない（131089990に含まれる）"
+    },
+    {
+      "key_code": "13108027001",
+      "area_name": "千石１丁目",
+      "oaza_code": "401",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108027002",
+      "area_name": "千石２丁目",
+      "oaza_code": "402",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108027003",
+      "area_name": "千石３丁目",
+      "oaza_code": "403",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108028000",
+      "area_name": "石島",
+      "oaza_code": "410",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108029000",
+      "area_name": "千田",
+      "oaza_code": "420",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108030000",
+      "area_name": "海辺",
+      "oaza_code": "430",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108031001",
+      "area_name": "扇橋１丁目",
+      "oaza_code": "441",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108031002",
+      "area_name": "扇橋２丁目",
+      "oaza_code": "442",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108031003",
+      "area_name": "扇橋３丁目",
+      "oaza_code": "443",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108032001",
+      "area_name": "猿江１丁目",
+      "oaza_code": "451",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108032002",
+      "area_name": "猿江２丁目",
+      "oaza_code": "452",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108033001",
+      "area_name": "住吉１丁目",
+      "oaza_code": "461",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108033002",
+      "area_name": "住吉２丁目",
+      "oaza_code": "462",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108034001",
+      "area_name": "毛利１丁目",
+      "oaza_code": "471",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108034002",
+      "area_name": "毛利２丁目",
+      "oaza_code": "472",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108035001",
+      "area_name": "木場１丁目",
+      "oaza_code": "501",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108035002",
+      "area_name": "木場２丁目",
+      "oaza_code": "502",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108035003",
+      "area_name": "木場３丁目",
+      "oaza_code": "503",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108035004",
+      "area_name": "木場４丁目",
+      "oaza_code": "504",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108035005",
+      "area_name": "木場５丁目",
+      "oaza_code": "505",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108035006",
+      "area_name": "木場６丁目",
+      "oaza_code": "506",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108036001",
+      "area_name": "東陽１丁目",
+      "oaza_code": "511",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108036002",
+      "area_name": "東陽２丁目",
+      "oaza_code": "512",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108036003",
+      "area_name": "東陽３丁目",
+      "oaza_code": "513",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108036004",
+      "area_name": "東陽４丁目",
+      "oaza_code": "514",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108036005",
+      "area_name": "東陽５丁目",
+      "oaza_code": "515",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108036006",
+      "area_name": "東陽６丁目",
+      "oaza_code": "516",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108036007",
+      "area_name": "東陽７丁目",
+      "oaza_code": "517",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108037001",
+      "area_name": "亀戸１丁目",
+      "oaza_code": "601",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108037002",
+      "area_name": "亀戸２丁目",
+      "oaza_code": "602",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108037003",
+      "area_name": "亀戸３丁目",
+      "oaza_code": "603",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108037004",
+      "area_name": "亀戸４丁目",
+      "oaza_code": "604",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108037005",
+      "area_name": "亀戸５丁目",
+      "oaza_code": "605",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108037006",
+      "area_name": "亀戸６丁目",
+      "oaza_code": "606",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108037007",
+      "area_name": "亀戸７丁目",
+      "oaza_code": "607",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108037008",
+      "area_name": "亀戸８丁目",
+      "oaza_code": "608",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108037009",
+      "area_name": "亀戸９丁目",
+      "oaza_code": "609",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108038001",
+      "area_name": "大島１丁目",
+      "oaza_code": "701",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108038002",
+      "area_name": "大島２丁目",
+      "oaza_code": "702",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108038003",
+      "area_name": "大島３丁目",
+      "oaza_code": "703",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108038004",
+      "area_name": "大島４丁目",
+      "oaza_code": "704",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108038005",
+      "area_name": "大島５丁目",
+      "oaza_code": "705",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108038006",
+      "area_name": "大島６丁目",
+      "oaza_code": "706",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108038007",
+      "area_name": "大島７丁目",
+      "oaza_code": "707",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108038008",
+      "area_name": "大島８丁目",
+      "oaza_code": "708",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108038009",
+      "area_name": "大島９丁目",
+      "oaza_code": "709",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108039001",
+      "area_name": "北砂１丁目",
+      "oaza_code": "801",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108039002",
+      "area_name": "北砂２丁目",
+      "oaza_code": "802",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108039003",
+      "area_name": "北砂３丁目",
+      "oaza_code": "803",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108039004",
+      "area_name": "北砂４丁目",
+      "oaza_code": "804",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108039005",
+      "area_name": "北砂５丁目",
+      "oaza_code": "805",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108039006",
+      "area_name": "北砂６丁目",
+      "oaza_code": "806",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108039007",
+      "area_name": "北砂７丁目",
+      "oaza_code": "807",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108040001",
+      "area_name": "東砂１丁目",
+      "oaza_code": "811",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108040002",
+      "area_name": "東砂２丁目",
+      "oaza_code": "812",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108040003",
+      "area_name": "東砂３丁目",
+      "oaza_code": "813",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108040004",
+      "area_name": "東砂４丁目",
+      "oaza_code": "814",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108040005",
+      "area_name": "東砂５丁目",
+      "oaza_code": "815",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108040006",
+      "area_name": "東砂６丁目",
+      "oaza_code": "816",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108040007",
+      "area_name": "東砂７丁目",
+      "oaza_code": "817",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108040008",
+      "area_name": "東砂８丁目",
+      "oaza_code": "818",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108041001",
+      "area_name": "南砂１丁目",
+      "oaza_code": "821",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108041002",
+      "area_name": "南砂２丁目",
+      "oaza_code": "822",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108041003",
+      "area_name": "南砂３丁目",
+      "oaza_code": "823",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108041004",
+      "area_name": "南砂４丁目",
+      "oaza_code": "824",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108041005",
+      "area_name": "南砂５丁目",
+      "oaza_code": "825",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108041006",
+      "area_name": "南砂６丁目",
+      "oaza_code": "826",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108041007",
+      "area_name": "南砂７丁目",
+      "oaza_code": "827",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108042001",
+      "area_name": "新砂１丁目",
+      "oaza_code": "831",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108042002",
+      "area_name": "新砂２丁目",
+      "oaza_code": "832",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108042003",
+      "area_name": "新砂３丁目",
+      "oaza_code": "833",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108043001",
+      "area_name": "新木場１丁目",
+      "oaza_code": "841",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108043002",
+      "area_name": "新木場２丁目",
+      "oaza_code": "842",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108043003",
+      "area_name": "新木場３丁目",
+      "oaza_code": "843",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108043004",
+      "area_name": "新木場４丁目",
+      "oaza_code": "844",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108044001",
+      "area_name": "夢の島１丁目",
+      "oaza_code": "851",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108044002",
+      "area_name": "夢の島２丁目",
+      "oaza_code": "852",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108044003",
+      "area_name": "夢の島３丁目",
+      "oaza_code": "853",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108045001",
+      "area_name": "若洲１丁目",
+      "oaza_code": "861",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108045002",
+      "area_name": "若洲２丁目",
+      "oaza_code": "862",
+      "muni_code": "131083"
+    },
+    {
+      "key_code": "13108045003",
+      "area_name": "若洲３丁目",
+      "oaza_code": "863",
+      "muni_code": "131083"
+    }
+  ]
+}
