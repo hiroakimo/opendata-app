@@ -522,6 +522,10 @@ def main() -> int:
             st.extend(insert_batches(table, cols,
                                      [o + (rec["sha256"],) for o in rows_d]))
 
+    # 書き出しは現行版が決まってから行う。読んだ順に書くと、同じ基準日に
+    # 複数の版があるとき、採用しない版が後勝ちで残ってしまう。
+    pending: list[tuple] = []     # (rec, gran, obs, source_files の行)
+
     # ---- 第1段: 全件を読み、レイアウトで振り分ける ----
     log("■ 読み取りとレイアウト判別")
     wide_jobs, long_jobs = [], []
@@ -594,7 +598,7 @@ def main() -> int:
                                           min(a[4], dd) if a else dd, dd)
 
         if not args.dry_run:
-            emit(rec, gran, res["obs"])
+            pending.append((rec, gran, res["obs"], src_rows[-1]))
         log(f"  OK    {rec['source_file']}  {len(res['obs']):,} 行  "
             f"[{gran}/{rec['_format']}]")
 
@@ -638,7 +642,7 @@ def main() -> int:
         note = "; ".join(([mismatch] if mismatch else []) + res["issues"]) or None
         src_rows.append(ledger(rec, gran, "ingested", note, len(obs), eff, dsrc))
         if not args.dry_run:
-            emit(rec, gran, obs)
+            pending.append((rec, gran, obs, src_rows[-1]))
         log(f"  OK    {rec['source_file']}  {len(obs):,} 行  "
             f"[{gran}/{rec['_format']}]" + (f"  ※{note}" if note else ""))
 
@@ -649,9 +653,21 @@ def main() -> int:
     for n in conflict_notes:
         log(f"\n※ {n}")
 
+    # ---- 現行版だけを書き出す ----
+    n_held = 0
+    for rec, gran, obs, row in pending:
+        if row["is_current"] != 1:
+            n_held += len(obs)
+            log(f"  書き出さない  {rec['source_file']}  {len(obs):,} 行  "
+                f"[{gran}] 採用しない版（sha256 {str(rec['sha256'])[:12]}…）")
+            continue
+        emit(rec, gran, obs)
+    pending.clear()
+
     unres = [a for a in alias_latest.values() if a[2] is None]
     log(f"\n取り込み {len(kept5) + len(kept1)} 件 / 除外 {len(skipped)} 件 / "
-        f"観測値 {n_obs:,} 行 / 未解決の別名 {len(unres)} 件")
+        f"観測値 {n_obs:,} 行（うち書き出さない版 {n_held:,} 行） / "
+        f"未解決の別名 {len(unres)} 件")
     if skipped:
         log("除外: " + ", ".join(str(x) for x in skipped))
     if unres:
