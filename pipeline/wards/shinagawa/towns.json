@@ -1,0 +1,1231 @@
+{
+ "muni_code": "131091",
+ "muni_name": "品川区",
+ "generated_at": "2026-09-16T14:19:30+00:00",
+ "key_code_scheme": "市区町村5桁＋S_AREA 6桁の11桁（丁目なしは末尾000）。境界の KEY_CODE は estat_key",
+ "area_code_rule": "計算規則は未確認。名称一致＋丁目番号＝(code//100)%1000＋町部分とS_AREA上3桁の一対一で対応づけ",
+ "town_part_to_s_area3": {
+  "100000": "001",
+  "200000": "002",
+  "300000": "003",
+  "400000": "004",
+  "500000": "005",
+  "600000": "006",
+  "700000": "007",
+  "800000": "008",
+  "900000": "009",
+  "1000000": "010",
+  "1100000": "011",
+  "1200000": "012",
+  "1300000": "013",
+  "1400000": "014",
+  "1500000": "015",
+  "1600000": "016",
+  "1700000": "017",
+  "1800000": "018",
+  "1900000": "019",
+  "2000000": "020",
+  "2100000": "021",
+  "2200000": "022",
+  "2300000": "023",
+  "2400000": "024",
+  "2500000": "025",
+  "2600000": "026",
+  "2700000": "027"
+ },
+ "boundary_source": {
+  "name": "e-Stat 令和2年国勢調査 小地域（町丁・字等）境界データ 東京都 世界測地系緯度経度 Shapefile",
+  "archive": "A002005212020DDSWC13.zip",
+  "file": "r2ka13.shp",
+  "dbf_sha256": "198aa78419301579c5d6333883ed4fbc793f383d914524f367ce4596a9482e81",
+  "shp_sha256": "b582065c424508d97f59b65d0b248b4c373e2676f0ccea37a3a6b9a1a86bc397",
+  "datum": "JGD2000"
+ },
+ "census_check": {
+  "ym": 202010,
+  "ratio_error": [
+   0.5,
+   2.0
+  ],
+  "ratio_warn": [
+   0.8,
+   1.25
+  ],
+  "warnings": [
+   "250000300 八潮3丁目: 住基19 / 国調43（比 0.44）"
+  ]
+ },
+ "towns": [
+  {
+   "area_code": "10000100",
+   "area_name": "荏原1丁目",
+   "district": "",
+   "key_code": "13109001001",
+   "estat_name": "荏原一丁目",
+   "estat_key": "13109001001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "10000200",
+   "area_name": "荏原2丁目",
+   "district": "",
+   "key_code": "13109001002",
+   "estat_name": "荏原二丁目",
+   "estat_key": "13109001002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "10000300",
+   "area_name": "荏原3丁目",
+   "district": "",
+   "key_code": "13109001003",
+   "estat_name": "荏原三丁目",
+   "estat_key": "13109001003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "10000400",
+   "area_name": "荏原4丁目",
+   "district": "",
+   "key_code": "13109001004",
+   "estat_name": "荏原四丁目",
+   "estat_key": "13109001004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "10000500",
+   "area_name": "荏原5丁目",
+   "district": "",
+   "key_code": "13109001005",
+   "estat_name": "荏原五丁目",
+   "estat_key": "13109001005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "10000600",
+   "area_name": "荏原6丁目",
+   "district": "",
+   "key_code": "13109001006",
+   "estat_name": "荏原六丁目",
+   "estat_key": "13109001006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "10000700",
+   "area_name": "荏原7丁目",
+   "district": "",
+   "key_code": "13109001007",
+   "estat_name": "荏原七丁目",
+   "estat_key": "13109001007",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "20000100",
+   "area_name": "大井1丁目",
+   "district": "",
+   "key_code": "13109002001",
+   "estat_name": "大井一丁目",
+   "estat_key": "13109002001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "20000200",
+   "area_name": "大井2丁目",
+   "district": "",
+   "key_code": "13109002002",
+   "estat_name": "大井二丁目",
+   "estat_key": "13109002002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "20000300",
+   "area_name": "大井3丁目",
+   "district": "",
+   "key_code": "13109002003",
+   "estat_name": "大井三丁目",
+   "estat_key": "13109002003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "20000400",
+   "area_name": "大井4丁目",
+   "district": "",
+   "key_code": "13109002004",
+   "estat_name": "大井四丁目",
+   "estat_key": "13109002004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "20000500",
+   "area_name": "大井5丁目",
+   "district": "",
+   "key_code": "13109002005",
+   "estat_name": "大井五丁目",
+   "estat_key": "13109002005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "20000600",
+   "area_name": "大井6丁目",
+   "district": "",
+   "key_code": "13109002006",
+   "estat_name": "大井六丁目",
+   "estat_key": "13109002006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "20000700",
+   "area_name": "大井7丁目",
+   "district": "",
+   "key_code": "13109002007",
+   "estat_name": "大井七丁目",
+   "estat_key": "13109002007",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "30000100",
+   "area_name": "大崎1丁目",
+   "district": "",
+   "key_code": "13109003001",
+   "estat_name": "大崎一丁目",
+   "estat_key": "13109003001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "30000200",
+   "area_name": "大崎2丁目",
+   "district": "",
+   "key_code": "13109003002",
+   "estat_name": "大崎二丁目",
+   "estat_key": "13109003002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "30000300",
+   "area_name": "大崎3丁目",
+   "district": "",
+   "key_code": "13109003003",
+   "estat_name": "大崎三丁目",
+   "estat_key": "13109003003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "30000400",
+   "area_name": "大崎4丁目",
+   "district": "",
+   "key_code": "13109003004",
+   "estat_name": "大崎四丁目",
+   "estat_key": "13109003004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "30000500",
+   "area_name": "大崎5丁目",
+   "district": "",
+   "key_code": "13109003005",
+   "estat_name": "大崎五丁目",
+   "estat_key": "13109003005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "40000100",
+   "area_name": "勝島1丁目",
+   "district": "",
+   "key_code": "13109004001",
+   "estat_name": "勝島一丁目",
+   "estat_key": "13109004001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "40000200",
+   "area_name": "勝島2丁目",
+   "district": "",
+   "key_code": "13109004002",
+   "estat_name": "勝島二丁目",
+   "estat_key": "13109004002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "40000300",
+   "area_name": "勝島3丁目",
+   "district": "",
+   "key_code": "13109004003",
+   "estat_name": "勝島三丁目",
+   "estat_key": "13109004003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "50000100",
+   "area_name": "上大崎1丁目",
+   "district": "",
+   "key_code": "13109005001",
+   "estat_name": "上大崎一丁目",
+   "estat_key": "13109005001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "50000200",
+   "area_name": "上大崎2丁目",
+   "district": "",
+   "key_code": "13109005002",
+   "estat_name": "上大崎二丁目",
+   "estat_key": "13109005002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "50000300",
+   "area_name": "上大崎3丁目",
+   "district": "",
+   "key_code": "13109005003",
+   "estat_name": "上大崎三丁目",
+   "estat_key": "13109005003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "50000400",
+   "area_name": "上大崎4丁目",
+   "district": "",
+   "key_code": "13109005004",
+   "estat_name": "上大崎四丁目",
+   "estat_key": "13109005004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "60000100",
+   "area_name": "北品川1丁目",
+   "district": "",
+   "key_code": "13109006001",
+   "estat_name": "北品川一丁目",
+   "estat_key": "13109006001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "60000200",
+   "area_name": "北品川2丁目",
+   "district": "",
+   "key_code": "13109006002",
+   "estat_name": "北品川二丁目",
+   "estat_key": "13109006002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "60000300",
+   "area_name": "北品川3丁目",
+   "district": "",
+   "key_code": "13109006003",
+   "estat_name": "北品川三丁目",
+   "estat_key": "13109006003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "60000400",
+   "area_name": "北品川4丁目",
+   "district": "",
+   "key_code": "13109006004",
+   "estat_name": "北品川四丁目",
+   "estat_key": "13109006004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "60000500",
+   "area_name": "北品川5丁目",
+   "district": "",
+   "key_code": "13109006005",
+   "estat_name": "北品川五丁目",
+   "estat_key": "13109006005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "60000600",
+   "area_name": "北品川6丁目",
+   "district": "",
+   "key_code": "13109006006",
+   "estat_name": "北品川六丁目",
+   "estat_key": "13109006006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "70000100",
+   "area_name": "小山1丁目",
+   "district": "",
+   "key_code": "13109007001",
+   "estat_name": "小山一丁目",
+   "estat_key": "13109007001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "70000200",
+   "area_name": "小山2丁目",
+   "district": "",
+   "key_code": "13109007002",
+   "estat_name": "小山二丁目",
+   "estat_key": "13109007002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "70000300",
+   "area_name": "小山3丁目",
+   "district": "",
+   "key_code": "13109007003",
+   "estat_name": "小山三丁目",
+   "estat_key": "13109007003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "70000400",
+   "area_name": "小山4丁目",
+   "district": "",
+   "key_code": "13109007004",
+   "estat_name": "小山四丁目",
+   "estat_key": "13109007004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "70000500",
+   "area_name": "小山5丁目",
+   "district": "",
+   "key_code": "13109007005",
+   "estat_name": "小山五丁目",
+   "estat_key": "13109007005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "70000600",
+   "area_name": "小山6丁目",
+   "district": "",
+   "key_code": "13109007006",
+   "estat_name": "小山六丁目",
+   "estat_key": "13109007006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "70000700",
+   "area_name": "小山7丁目",
+   "district": "",
+   "key_code": "13109007007",
+   "estat_name": "小山七丁目",
+   "estat_key": "13109007007",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "80000100",
+   "area_name": "小山台1丁目",
+   "district": "",
+   "key_code": "13109008001",
+   "estat_name": "小山台一丁目",
+   "estat_key": "13109008001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "80000200",
+   "area_name": "小山台2丁目",
+   "district": "",
+   "key_code": "13109008002",
+   "estat_name": "小山台二丁目",
+   "estat_key": "13109008002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "90000100",
+   "area_name": "戸越1丁目",
+   "district": "",
+   "key_code": "13109009001",
+   "estat_name": "戸越一丁目",
+   "estat_key": "13109009001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "90000200",
+   "area_name": "戸越2丁目",
+   "district": "",
+   "key_code": "13109009002",
+   "estat_name": "戸越二丁目",
+   "estat_key": "13109009002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "90000300",
+   "area_name": "戸越3丁目",
+   "district": "",
+   "key_code": "13109009003",
+   "estat_name": "戸越三丁目",
+   "estat_key": "13109009003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "90000400",
+   "area_name": "戸越4丁目",
+   "district": "",
+   "key_code": "13109009004",
+   "estat_name": "戸越四丁目",
+   "estat_key": "13109009004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "90000500",
+   "area_name": "戸越5丁目",
+   "district": "",
+   "key_code": "13109009005",
+   "estat_name": "戸越五丁目",
+   "estat_key": "13109009005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "90000600",
+   "area_name": "戸越6丁目",
+   "district": "",
+   "key_code": "13109009006",
+   "estat_name": "戸越六丁目",
+   "estat_key": "13109009006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "100000100",
+   "area_name": "中延1丁目",
+   "district": "",
+   "key_code": "13109010001",
+   "estat_name": "中延一丁目",
+   "estat_key": "13109010001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "100000200",
+   "area_name": "中延2丁目",
+   "district": "",
+   "key_code": "13109010002",
+   "estat_name": "中延二丁目",
+   "estat_key": "13109010002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "100000300",
+   "area_name": "中延3丁目",
+   "district": "",
+   "key_code": "13109010003",
+   "estat_name": "中延三丁目",
+   "estat_key": "13109010003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "100000400",
+   "area_name": "中延4丁目",
+   "district": "",
+   "key_code": "13109010004",
+   "estat_name": "中延四丁目",
+   "estat_key": "13109010004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "100000500",
+   "area_name": "中延5丁目",
+   "district": "",
+   "key_code": "13109010005",
+   "estat_name": "中延五丁目",
+   "estat_key": "13109010005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "100000600",
+   "area_name": "中延6丁目",
+   "district": "",
+   "key_code": "13109010006",
+   "estat_name": "中延六丁目",
+   "estat_key": "13109010006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "110000100",
+   "area_name": "西大井1丁目",
+   "district": "",
+   "key_code": "13109011001",
+   "estat_name": "西大井一丁目",
+   "estat_key": "13109011001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "110000200",
+   "area_name": "西大井2丁目",
+   "district": "",
+   "key_code": "13109011002",
+   "estat_name": "西大井二丁目",
+   "estat_key": "13109011002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "110000300",
+   "area_name": "西大井3丁目",
+   "district": "",
+   "key_code": "13109011003",
+   "estat_name": "西大井三丁目",
+   "estat_key": "13109011003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "110000400",
+   "area_name": "西大井4丁目",
+   "district": "",
+   "key_code": "13109011004",
+   "estat_name": "西大井四丁目",
+   "estat_key": "13109011004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "110000500",
+   "area_name": "西大井5丁目",
+   "district": "",
+   "key_code": "13109011005",
+   "estat_name": "西大井五丁目",
+   "estat_key": "13109011005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "110000600",
+   "area_name": "西大井6丁目",
+   "district": "",
+   "key_code": "13109011006",
+   "estat_name": "西大井六丁目",
+   "estat_key": "13109011006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "120000100",
+   "area_name": "西五反田1丁目",
+   "district": "",
+   "key_code": "13109012001",
+   "estat_name": "西五反田一丁目",
+   "estat_key": "13109012001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "120000200",
+   "area_name": "西五反田2丁目",
+   "district": "",
+   "key_code": "13109012002",
+   "estat_name": "西五反田二丁目",
+   "estat_key": "13109012002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "120000300",
+   "area_name": "西五反田3丁目",
+   "district": "",
+   "key_code": "13109012003",
+   "estat_name": "西五反田三丁目",
+   "estat_key": "13109012003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "120000400",
+   "area_name": "西五反田4丁目",
+   "district": "",
+   "key_code": "13109012004",
+   "estat_name": "西五反田四丁目",
+   "estat_key": "13109012004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "120000500",
+   "area_name": "西五反田5丁目",
+   "district": "",
+   "key_code": "13109012005",
+   "estat_name": "西五反田五丁目",
+   "estat_key": "13109012005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "120000600",
+   "area_name": "西五反田6丁目",
+   "district": "",
+   "key_code": "13109012006",
+   "estat_name": "西五反田六丁目",
+   "estat_key": "13109012006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "120000700",
+   "area_name": "西五反田7丁目",
+   "district": "",
+   "key_code": "13109012007",
+   "estat_name": "西五反田七丁目",
+   "estat_key": "13109012007",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "120000800",
+   "area_name": "西五反田8丁目",
+   "district": "",
+   "key_code": "13109012008",
+   "estat_name": "西五反田八丁目",
+   "estat_key": "13109012008",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "130000100",
+   "area_name": "西品川1丁目",
+   "district": "",
+   "key_code": "13109013001",
+   "estat_name": "西品川一丁目",
+   "estat_key": "13109013001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "130000200",
+   "area_name": "西品川2丁目",
+   "district": "",
+   "key_code": "13109013002",
+   "estat_name": "西品川二丁目",
+   "estat_key": "13109013002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "130000300",
+   "area_name": "西品川3丁目",
+   "district": "",
+   "key_code": "13109013003",
+   "estat_name": "西品川三丁目",
+   "estat_key": "13109013003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "140000100",
+   "area_name": "西中延1丁目",
+   "district": "",
+   "key_code": "13109014001",
+   "estat_name": "西中延一丁目",
+   "estat_key": "13109014001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "140000200",
+   "area_name": "西中延2丁目",
+   "district": "",
+   "key_code": "13109014002",
+   "estat_name": "西中延二丁目",
+   "estat_key": "13109014002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "140000300",
+   "area_name": "西中延3丁目",
+   "district": "",
+   "key_code": "13109014003",
+   "estat_name": "西中延三丁目",
+   "estat_key": "13109014003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "150000100",
+   "area_name": "旗の台1丁目",
+   "district": "",
+   "key_code": "13109015001",
+   "estat_name": "旗の台一丁目",
+   "estat_key": "13109015001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "150000200",
+   "area_name": "旗の台2丁目",
+   "district": "",
+   "key_code": "13109015002",
+   "estat_name": "旗の台二丁目",
+   "estat_key": "13109015002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "150000300",
+   "area_name": "旗の台3丁目",
+   "district": "",
+   "key_code": "13109015003",
+   "estat_name": "旗の台三丁目",
+   "estat_key": "13109015003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "150000400",
+   "area_name": "旗の台4丁目",
+   "district": "",
+   "key_code": "13109015004",
+   "estat_name": "旗の台四丁目",
+   "estat_key": "13109015004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "150000500",
+   "area_name": "旗の台5丁目",
+   "district": "",
+   "key_code": "13109015005",
+   "estat_name": "旗の台五丁目",
+   "estat_key": "13109015005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "150000600",
+   "area_name": "旗の台6丁目",
+   "district": "",
+   "key_code": "13109015006",
+   "estat_name": "旗の台六丁目",
+   "estat_key": "13109015006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "160000100",
+   "area_name": "東大井1丁目",
+   "district": "",
+   "key_code": "13109016001",
+   "estat_name": "東大井一丁目",
+   "estat_key": "13109016001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "160000200",
+   "area_name": "東大井2丁目",
+   "district": "",
+   "key_code": "13109016002",
+   "estat_name": "東大井二丁目",
+   "estat_key": "13109016002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "160000300",
+   "area_name": "東大井3丁目",
+   "district": "",
+   "key_code": "13109016003",
+   "estat_name": "東大井三丁目",
+   "estat_key": "13109016003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "160000400",
+   "area_name": "東大井4丁目",
+   "district": "",
+   "key_code": "13109016004",
+   "estat_name": "東大井四丁目",
+   "estat_key": "13109016004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "160000500",
+   "area_name": "東大井5丁目",
+   "district": "",
+   "key_code": "13109016005",
+   "estat_name": "東大井五丁目",
+   "estat_key": "13109016005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "160000600",
+   "area_name": "東大井6丁目",
+   "district": "",
+   "key_code": "13109016006",
+   "estat_name": "東大井六丁目",
+   "estat_key": "13109016006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "170000100",
+   "area_name": "東五反田1丁目",
+   "district": "",
+   "key_code": "13109017001",
+   "estat_name": "東五反田一丁目",
+   "estat_key": "13109017001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "170000200",
+   "area_name": "東五反田2丁目",
+   "district": "",
+   "key_code": "13109017002",
+   "estat_name": "東五反田二丁目",
+   "estat_key": "13109017002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "170000300",
+   "area_name": "東五反田3丁目",
+   "district": "",
+   "key_code": "13109017003",
+   "estat_name": "東五反田三丁目",
+   "estat_key": "13109017003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "170000400",
+   "area_name": "東五反田4丁目",
+   "district": "",
+   "key_code": "13109017004",
+   "estat_name": "東五反田四丁目",
+   "estat_key": "13109017004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "170000500",
+   "area_name": "東五反田5丁目",
+   "district": "",
+   "key_code": "13109017005",
+   "estat_name": "東五反田五丁目",
+   "estat_key": "13109017005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "180000100",
+   "area_name": "東品川1丁目",
+   "district": "",
+   "key_code": "13109018001",
+   "estat_name": "東品川一丁目",
+   "estat_key": "13109018001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "180000200",
+   "area_name": "東品川2丁目",
+   "district": "",
+   "key_code": "13109018002",
+   "estat_name": "東品川二丁目",
+   "estat_key": "13109018002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "180000300",
+   "area_name": "東品川3丁目",
+   "district": "",
+   "key_code": "13109018003",
+   "estat_name": "東品川三丁目",
+   "estat_key": "13109018003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "180000400",
+   "area_name": "東品川4丁目",
+   "district": "",
+   "key_code": "13109018004",
+   "estat_name": "東品川四丁目",
+   "estat_key": "13109018004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "180000500",
+   "area_name": "東品川5丁目",
+   "district": "",
+   "key_code": "13109018005",
+   "estat_name": "東品川五丁目",
+   "estat_key": "13109018005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "190000100",
+   "area_name": "東中延1丁目",
+   "district": "",
+   "key_code": "13109019001",
+   "estat_name": "東中延一丁目",
+   "estat_key": "13109019001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "190000200",
+   "area_name": "東中延2丁目",
+   "district": "",
+   "key_code": "13109019002",
+   "estat_name": "東中延二丁目",
+   "estat_key": "13109019002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "200000100",
+   "area_name": "平塚1丁目",
+   "district": "",
+   "key_code": "13109020001",
+   "estat_name": "平塚一丁目",
+   "estat_key": "13109020001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "200000200",
+   "area_name": "平塚2丁目",
+   "district": "",
+   "key_code": "13109020002",
+   "estat_name": "平塚二丁目",
+   "estat_key": "13109020002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "200000300",
+   "area_name": "平塚3丁目",
+   "district": "",
+   "key_code": "13109020003",
+   "estat_name": "平塚三丁目",
+   "estat_key": "13109020003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "210000100",
+   "area_name": "広町1丁目",
+   "district": "",
+   "key_code": "13109021001",
+   "estat_name": "広町一丁目",
+   "estat_key": "13109021001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "210000200",
+   "area_name": "広町2丁目",
+   "district": "",
+   "key_code": "13109021002",
+   "estat_name": "広町二丁目",
+   "estat_key": "13109021002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "220000100",
+   "area_name": "二葉1丁目",
+   "district": "",
+   "key_code": "13109022001",
+   "estat_name": "二葉一丁目",
+   "estat_key": "13109022001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "220000200",
+   "area_name": "二葉2丁目",
+   "district": "",
+   "key_code": "13109022002",
+   "estat_name": "二葉二丁目",
+   "estat_key": "13109022002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "220000300",
+   "area_name": "二葉3丁目",
+   "district": "",
+   "key_code": "13109022003",
+   "estat_name": "二葉三丁目",
+   "estat_key": "13109022003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "220000400",
+   "area_name": "二葉4丁目",
+   "district": "",
+   "key_code": "13109022004",
+   "estat_name": "二葉四丁目",
+   "estat_key": "13109022004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "230000100",
+   "area_name": "南大井1丁目",
+   "district": "",
+   "key_code": "13109023001",
+   "estat_name": "南大井一丁目",
+   "estat_key": "13109023001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "230000200",
+   "area_name": "南大井2丁目",
+   "district": "",
+   "key_code": "13109023002",
+   "estat_name": "南大井二丁目",
+   "estat_key": "13109023002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "230000300",
+   "area_name": "南大井3丁目",
+   "district": "",
+   "key_code": "13109023003",
+   "estat_name": "南大井三丁目",
+   "estat_key": "13109023003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "230000400",
+   "area_name": "南大井4丁目",
+   "district": "",
+   "key_code": "13109023004",
+   "estat_name": "南大井四丁目",
+   "estat_key": "13109023004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "230000500",
+   "area_name": "南大井5丁目",
+   "district": "",
+   "key_code": "13109023005",
+   "estat_name": "南大井五丁目",
+   "estat_key": "13109023005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "230000600",
+   "area_name": "南大井6丁目",
+   "district": "",
+   "key_code": "13109023006",
+   "estat_name": "南大井六丁目",
+   "estat_key": "13109023006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "240000100",
+   "area_name": "南品川1丁目",
+   "district": "",
+   "key_code": "13109024001",
+   "estat_name": "南品川一丁目",
+   "estat_key": "13109024001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "240000200",
+   "area_name": "南品川2丁目",
+   "district": "",
+   "key_code": "13109024002",
+   "estat_name": "南品川二丁目",
+   "estat_key": "13109024002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "240000300",
+   "area_name": "南品川3丁目",
+   "district": "",
+   "key_code": "13109024003",
+   "estat_name": "南品川三丁目",
+   "estat_key": "13109024003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "240000400",
+   "area_name": "南品川4丁目",
+   "district": "",
+   "key_code": "13109024004",
+   "estat_name": "南品川四丁目",
+   "estat_key": "13109024004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "240000500",
+   "area_name": "南品川5丁目",
+   "district": "",
+   "key_code": "13109024005",
+   "estat_name": "南品川五丁目",
+   "estat_key": "13109024005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "240000600",
+   "area_name": "南品川6丁目",
+   "district": "",
+   "key_code": "13109024006",
+   "estat_name": "南品川六丁目",
+   "estat_key": "13109024006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "250000100",
+   "area_name": "八潮1丁目",
+   "district": "",
+   "key_code": "13109025001",
+   "estat_name": "八潮一丁目",
+   "estat_key": "13109025001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "250000200",
+   "area_name": "八潮2丁目",
+   "district": "",
+   "key_code": "13109025002",
+   "estat_name": "八潮二丁目",
+   "estat_key": "13109025002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "250000300",
+   "area_name": "八潮3丁目",
+   "district": "",
+   "key_code": "13109025003",
+   "estat_name": "八潮三丁目",
+   "estat_key": "13109025003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "250000400",
+   "area_name": "八潮4丁目",
+   "district": "",
+   "key_code": "13109025004",
+   "estat_name": "八潮四丁目",
+   "estat_key": "13109025004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "250000500",
+   "area_name": "八潮5丁目",
+   "district": "",
+   "key_code": "13109025005",
+   "estat_name": "八潮五丁目",
+   "estat_key": "13109025005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "260000100",
+   "area_name": "豊町1丁目",
+   "district": "",
+   "key_code": "13109026001",
+   "estat_name": "豊町一丁目",
+   "estat_key": "13109026001",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "260000200",
+   "area_name": "豊町2丁目",
+   "district": "",
+   "key_code": "13109026002",
+   "estat_name": "豊町二丁目",
+   "estat_key": "13109026002",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "260000300",
+   "area_name": "豊町3丁目",
+   "district": "",
+   "key_code": "13109026003",
+   "estat_name": "豊町三丁目",
+   "estat_key": "13109026003",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "260000400",
+   "area_name": "豊町4丁目",
+   "district": "",
+   "key_code": "13109026004",
+   "estat_name": "豊町四丁目",
+   "estat_key": "13109026004",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "260000500",
+   "area_name": "豊町5丁目",
+   "district": "",
+   "key_code": "13109026005",
+   "estat_name": "豊町五丁目",
+   "estat_key": "13109026005",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "260000600",
+   "area_name": "豊町6丁目",
+   "district": "",
+   "key_code": "13109026006",
+   "estat_name": "豊町六丁目",
+   "estat_key": "13109026006",
+   "matched_by": "name+code_structure"
+  },
+  {
+   "area_code": "270000000",
+   "area_name": "東八潮",
+   "district": "",
+   "key_code": "13109027000",
+   "estat_name": "東八潮",
+   "estat_key": "131090270",
+   "matched_by": "name+code_structure"
+  }
+ ],
+ "excluded": []
+}
